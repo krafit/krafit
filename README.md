@@ -18,7 +18,7 @@ If you're from Germany and interested in WordPress, you might know my weekly new
 - [WordPress News #497 / WordPress 7.2, CloudFest Hackathon, Charity Hackathon und kein WCUS](https://feed.kraut.press/link/14399/17569709/497)
 - [WordPress News #496 / API-Adventskalender, WP-CLI, Marktanteile und fertige Plugins](https://feed.kraut.press/link/14399/17559566/496)
 - [WordPress News #495 / Tschüss Dashicons, Hallo Wien, WP-Rocket-Lücke](https://feed.kraut.press/link/14399/17543449/495)
-- [WordPress News #493 / Secrets API, Ärger mit Strato und das Fediverse-Creator-Tag](https://feed.kraut.press/link/14399/17525401/493)
+- [WordPress News #494 / Das große Release,  Schwachstellen, nTLDs und Security Header](https://feed.kraut.press/link/14399/17576455/494)
 <!-- BLOG-POST-LIST:END -->
 
 
